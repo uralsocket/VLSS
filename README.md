@@ -2,7 +2,7 @@
 
 Локальная обработка видео на Mac с Apple silicon. VLSS ищет повторяющиеся кадры, достраивает промежуточные и увеличивает разрешение с сохранением пропорций.
 
-[Скачать VLSS для macOS](https://github.com/uralsocket/VLSS/releases/download/v1.0.0/VLSS.zip) · [Страница приложения](https://gleb.day/vlss/)
+[Скачать VLSS для macOS](https://github.com/uralsocket/VLSS/releases/download/v1.0.1/VLSS.zip) · [Страница приложения](https://gleb.day/vlss/)
 
 <img src="window.png" width="420" alt="Очередь VLSS">
 
